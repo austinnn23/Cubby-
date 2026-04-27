@@ -1,0 +1,40 @@
+# Bite It Trust — privacy-first defaults
+# Anything sensitive (PDFs, financials, names) stays local and is NOT pushed.
+# README files in each folder ARE tracked so the structure is shared.
+
+# Folder-by-folder: ignore everything except README.md
+01-trust-documents/*
+!01-trust-documents/README.md
+
+02-entity-documents/**
+!02-entity-documents/README.md
+
+03-financials/**
+!03-financials/README.md
+
+04-tax-and-compliance/**
+!04-tax-and-compliance/README.md
+
+05-insurance-and-real-estate/**
+!05-insurance-and-real-estate/README.md
+
+# Notes — everything except README is private (may contain names, etc.)
+notes/*
+!notes/README.md
+
+# All PDFs everywhere, just in case
+*.pdf
+*.PDF
+
+# Spreadsheets and exports
+*.xlsx
+*.xls
+*.csv
+*.numbers
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
